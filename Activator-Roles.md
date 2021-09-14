@@ -140,7 +140,7 @@ Typical Duties (but not limited to):
 * Assist Tasking Role to Determine Appropriate Features to Map
 * Facilitate Data Import(s) as Necessary
 
-Tasking Lead
+## Tasking Lead
 Profile Overview: Setup and manage mapping projects as well as help coordinate priorities.
 
 Required Training:
