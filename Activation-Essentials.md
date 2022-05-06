@@ -1,6 +1,6 @@
 This course will teach volunteers interested in participating further in HOT Activation and is required training to perform activities during an Activation on behalf of HOT.
 
-# Section: Activation Anatomy 
+# Unit: Activation Anatomy 
 A look at where the concept of Activation comes from and the HOT policy and guidance behind Disaster Mapping.
 
 ## Required Reading
@@ -30,7 +30,7 @@ This lesson teaches what HOT does to remain ready to respond.
 * Capacity Building
 * Disaster Monitoring
 
-# Section: Activation Walk-through
+# Unit: Activation Walk-through
 Explores the details of when and how HOT activates and the activities performed during the three phases.
 
 ## Required Reading
