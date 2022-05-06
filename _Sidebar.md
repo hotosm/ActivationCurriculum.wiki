@@ -1,6 +1,9 @@
-# Versions
-## Version 1 (Roles)
-### Role Course Syllabi 
-[[Activation Essentials]]
-[[Reporting Role]]
+[[Home]]
+
+# Course Syllabi
 ## Version 2 (Tiers)
+Coming Soon
+## Version 1 (Roles)
+### Role Course
+* [[Activation Essentials]]
+* [[Reporting Role]]
