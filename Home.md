@@ -8,14 +8,14 @@ Version 1 of the Activation Protocol used 11 training courses for 10 Activator R
 > Visit [[Activation Essentials]] for the course syllabus
 
 > Visit each Activator Role page for a detailed syllabus for each role course
-* [[Reporting Role]]
-* [[Community Care]]
-* [[Partner Liaison]]
-* [[Public Relations]]
-* [[Usability Role]]
-* [[Validation Role]]
-* [[Imagery Role]]
-* [[Data Role]]
+>> * [[Reporting Role]]
+>> * [[Community Care]]
+>> * [[Partner Liaison]]
+>> * [[Public Relations]]
+>> * [[Usability Role]]
+>> * [[Validation Role]]
+>> * [[Imagery Role]]
+>> * [[Data Role]]
 * [[Tasking Role]]
 * [[Activation Lead]]
 
