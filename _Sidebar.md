@@ -7,6 +7,7 @@ Coming Soon
 ### Role Course
 * [[Activation Essentials]]
 * [[Reporting Role]]
+* [[Community Care]]
 * [[Partner Liaison]]
 * [[Public Relations]]
 * [[Usability Role]]
