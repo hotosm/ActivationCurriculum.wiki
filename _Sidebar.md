@@ -3,6 +3,10 @@
 # HOT Activator Training Wiki
 ## Version 2 (Tiers)
 Coming Soon
+* [[Tier 1]]
+* [[Tier 2]]
+* [[Tier 3]]
+* [[Tier 4]]
 ## Version 1 (Roles)
 ### Course Syllabi
 * [[Activation Essentials]]
