@@ -1,10 +1,10 @@
 [[Home]]
 
-# Course Syllabi
+# HOT Training Center Wiki
 ## Version 2 (Tiers)
 Coming Soon
 ## Version 1 (Roles)
-### Role Course
+### Course Syllabi
 * [[Activation Essentials]]
 * [[Reporting Role]]
 * [[Community Care]]
