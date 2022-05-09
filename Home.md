@@ -1,6 +1,11 @@
 Welcome to the Activation Curriculum wiki!
 ***
 **Version 2** (coming soon) uses a Tier System (with four modules) to teach the knowledge necessary for an individual, community, or organization, to be able to coordinate any disaster mapping response successfully.
+* [[Tier 1]]
+* [[Tier 2]]
+* [[Tier 3]]
+* [[Tier 4]]
+
 ***
 **Version 1** of the Activation Protocol used 11 training courses for 10 Activator Roles (1 required for all roles, 10 role specific courses). 
 > Visit [[Activator Roles]] for an overview of the 10 roles
