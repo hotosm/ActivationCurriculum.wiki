@@ -1,6 +1,6 @@
 [[Home]]
 
-# HOT Training Center Wiki
+# HOT Activator Training Wiki
 ## Version 2 (Tiers)
 Coming Soon
 ## Version 1 (Roles)
