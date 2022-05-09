@@ -17,6 +17,6 @@ Topics:
 * Partner Projects
 
 # Activities / Assigments
-* Maintain Communications with Existing Partners
-* Create Pathways for Communications with New/Potential Partners
-* Facilitate Communication Between HOT and Partners (Existing & New/Potential)
+* Introduction (course submission)
+* Partner Comms (live/non-event)
+* Partner Comms (live/event coordination)
