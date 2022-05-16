@@ -29,7 +29,7 @@ It is expected that before taking this course, persons interested in coordinatin
 * Nepal 2015 Earthquake Reports - https://www.hotosm.org/projects/nepal_2015_earthquake_response
   * Nepal Earthquake: A note of thanks to HOT’s aerial imagery providers
   * Kathmandu Living Labs is working to respond in Nepal: help them out!
-  * https://www.hotosm.org/updates/2015-05-27_help_improve_mapping_take_hot's_community_survey
+  * Help improve mapping: Take HOT's community survey
 * Ushahidi Blog - https://www.ushahidi.com/about/blog
   * A Road Not Yet Traveled
 * Wilson Center Publication - https://www.wilsoncenter.org
