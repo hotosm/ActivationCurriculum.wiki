@@ -37,21 +37,33 @@ It is expected that before taking this course, persons interested in coordinatin
 ***
 ## Lesson Plan
 ### Lesson 1: Anatomy of an Activation
-This lesson will introduce the Activator Trainee to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up.
+This lesson will introduce the student to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up.
 ### Lesson 2: Caring for the Community, Team and Self
 This lesson covers the basics of physical, emotional/mental and legal risk to not just the Activator but to everyone involved in a response. Ways to mitigate risk and reduce impact of the negative aspects of being involved in a response are given.
 ### Lesson 3: Effective Communications
 The final lesson in this course will explain the myriad of ways that communication happens internally and externally during a response. Setting new Activators up for successfully triaging and managing communication during the often hectic first days of an incident.
 ***
 ## Quizzes and Tests
-
+### Quizzes
+* Each Lesson will have a 'practice' quiz (not counted toward endorsement) that will present at least two questions from a pool of four to six that will test the student's retention of the material in that lesson.
+### Tests 
+* This lesson will have one final test/exam that will present the student four to six questions out of a pool of eight to ten. This will be graded and to pass the participant will need to get 80% or greater correct. Once complete the student will be recognized as a Tier 1 Activator - Trainee.
 ***
 ## Tasks and Endorsements
-
+### Task 1: Introduction
+The trainee will need to send an email to the Activation Working Group to introduce themselves
+### Task 2: Size-up
+The trainee uses the pre-determined form of Disaster Services to submit a size-up of a new incident.
+### Task 3: Participate
+The trainee will need to participate in an Activation, or Simulation to finish this final task. Submitting documentation of their contribution to communication during the Activation.
 ***
 ## Course Planner
-
+* Individuals looking to become an Activator need to start with this course. The course (will be) available at courses.hotosm.org it will take approximately 5 minutes to register a new profile or you can use a google login. Once logged in to the site, it will take another approximately 5 minutes to register for the course. Navigate to the Activation Courses, Version 2 and select the Activator Tier 1 course.
+* Many of the reading materials have links to further reading and so could be a very time consuming effort. We only expect that you follow into the first link that we name (example: Activation Protocol links to a page on the hotosm.org website, clicking Activation Protocol Version 2 takes you to the document we expect you to read, following any further links is optional). That said, there are a lot of readings that we require because instead of trying to recreate the material in this course, we prefer to send you to the source. Each required reading has a rough estimate of time we expect it to take an average reader (of English - where possible we send you to sources like LearnOSM that have other languages available but some material is only available in English).
+* Each Lesson is designed to take about 2 hours for the average student. This only includes going through the course material (following one link deep as with required reading), and doing the practice quizzes once or twice. In the case of the Tier 1 Activator course, this would mean three lessons would take about six hours and the final exam taking another 30 minutes per attempt along with registration you should expect the entire training to take around seven hours. 
+* The Tasks/Endorsement section will be highly variable since some of the tasks can only be accomplished when an opportunity arises. In general, we expect most Activator trainees to be able to complete one tier in less than one month or potentially a trainee could complete all four tiers and become an Activation Lead in two to three months if they stay engaged and opportunities for endorsement are favorable.
 ***
 ## Completion Recognition
-
+### Tier 1 Activator
+This is the general recognition given to those who complete this (Activator Tier 1) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 1 Activator Trainee) and upon completion of all endorsements (Tier 1 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T1 Trainee and T1 Activator).
 ***
