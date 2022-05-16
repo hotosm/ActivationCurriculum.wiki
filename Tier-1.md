@@ -13,7 +13,27 @@ It is expected that before taking this course, persons interested in coordinatin
 3. **Assess an Area of Interest** - Before mappers can be directed to add missing features (buildings, roads, etc.) the area must be assessed to determine what features are missing, what features would be most useful to map, where is the greatest need, and what imagery should be used? All Tier 1 Activators should know how to perform this assessment (a.k.a. "Size-up") so that lead Activators have the information necessary to make informed, appropriate, decisions on how to respond.
 ***
 ## Required Reading
-
+* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
+* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
+* LearnOSM - https://learnosm.org/en/
+  * Coordination Section
+  * Reviewing the Data
+  * Introduction to Aerial Imagery
+  * Correcting Imagery Offset
+  * Aerial Imagery & Alignment - iD editor
+  * JOSM - Adding Aerial Imagery
+* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
+  * Guidance for Collaborating with Volunteers & Technical Communities
+  * Guidance for Collaborating with Formal Humanitarian Organizations
+  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
+* Nepal 2015 Earthquake Reports - https://www.hotosm.org/projects/nepal_2015_earthquake_response
+  * Nepal Earthquake: A note of thanks to HOT’s aerial imagery providers
+  * Kathmandu Living Labs is working to respond in Nepal: help them out!
+  * https://www.hotosm.org/updates/2015-05-27_help_improve_mapping_take_hot's_community_survey
+* Ushahidi Blog - https://www.ushahidi.com/about/blog
+  * A Road Not Yet Traveled
+* Wilson Center Publication - https://www.wilsoncenter.org
+  * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
 ***
 ## Lesson Plan
 
