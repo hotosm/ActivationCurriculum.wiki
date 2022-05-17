@@ -2,7 +2,7 @@
 
 # HOT Activator Training Wiki
 ## Version 2 (Tiers)
-Coming Soon
+Work In Progress
 * [[Tier 1]]
 * [[Tier 2]]
 * [[Tier 3]]
