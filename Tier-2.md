@@ -25,7 +25,7 @@ Sample Text
 ### Quizzes
 * Each Lesson will have a 'practice' quiz (not counted toward endorsement) that will present at least two questions from a pool of four to six that will test the student's retention of the material in that lesson.
 ### Tests 
-* This lesson will have one final test/exam that will present the student four to six questions out of a pool of eight to ten. This will be graded and to pass the participant will need to get 80% or greater correct. Once complete the student will be recognized as a Tier X Activator - Trainee.
+* This lesson will have one final test/exam that will present the student four to six questions out of a pool of eight to ten. This will be graded and to pass the participant will need to get 80% or greater correct. Once complete the student will be recognized as a Tier 2 Activator - Trainee.
 ***
 ## Tasks and Endorsements
 ### Task 1: Example
