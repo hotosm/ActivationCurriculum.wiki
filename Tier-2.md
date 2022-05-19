@@ -8,8 +8,9 @@ At the end of this course students will be considered a "Tier 2 Activator" and h
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 Activator course.
 ***
 ## Objectives
-1. 
-
+1. **Ensure Data Quality** - some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
+2. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders.
+3. **Review and Learn** - an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
 ***
 ## Required Reading
 * 
