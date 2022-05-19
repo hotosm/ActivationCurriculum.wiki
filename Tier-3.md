@@ -1,11 +1,11 @@
 # Course: Activator Tier 3 Training
 ## Description
-Sample Text
+At Tier 3, Activators will be tasked with working with partners and communities to identify needs, fulfill requests (including imagery and data imports) in order to create mapping projects.
 ## Expectation
-Sample Text
+At the end of this course students will be considered a "Tier 3 Activator" and have understanding and know-how to address imagery needs, employ area of interest precision tools (like MapSwipe), determine appropriate mapping tools, and create well-designed Tasking Manager mapping projects.
 ***
 ## Prerequisite(s)
-
+In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 and Tier 2 Activator courses.
 ***
 ## Objectives
 1. 
