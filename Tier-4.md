@@ -1,11 +1,11 @@
 # Course: Activator Tier 4 Training
 ## Description
-Sample Text
+Tier 4, or "Lead" Activators are trained to manage an effective response. 
 ## Expectation
-Sample Text
+At the end of this course students will be considered a "Tier 4 Activator" or "Activation Lead" and have understanding and know-how to lead a disaster mapping team, address any issue that may come up along the way, and ultimately reach a successful conclusion. Completing this course is required to declare an Activation and deploy resources of HOT for a response.
 ***
 ## Prerequisite(s)
-
+In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1, Tier 2 and Tier 3 Activator courses.
 ***
 ## Objectives
 1. 
