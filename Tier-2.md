@@ -1,11 +1,11 @@
 # Course: Activator Tier 2 Training
 ## Description
-Sample Text
+Tier 2 introduces some advanced OSM topics like imports, tagging and data quality. It also expands on 'soft skills' like communication and partner liaising.
 ## Expectation
-Sample Text
+At the end of this course students will be considered a "Tier 2 Activator" and have knowledge and skills to help internal, as well as external, stakeholders understand and use OpenStreetMap data for disaster response and recovery. Additionally Tier 2 Activators will be able to conduct a thorough Debrief and After Action Review, capturing lessons learned and helping improve Disaster Services.
 ***
 ## Prerequisite(s)
-
+In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 Activator course.
 ***
 ## Objectives
 1. 
