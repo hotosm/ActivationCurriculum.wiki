@@ -13,8 +13,12 @@ In order to begin this course, students need to have completed the coursework an
 3. **Create and Manage Mapping Projects** - A key privilege of Tier 3 Activators is that they will be trained and granted access to create projects on the HOT Tasking Manager. Students will also be introduced to other tools for mapping projects to consider using if the TM is not the correct source. Becoming managers/project creators on these other tools is not managed by HOT directly, so it will be up to the Tier 3 Activator to request permissions if/when it becomes necessary.
 ***
 ## Required Reading
-* 
-  *
+* HOT Membership Code - https://github.com/hotosm/hotosm-website/blob/gh-pages/downloads/HOT-Membership-Code.pdf
+* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
+  * Guidance for Collaborating with Formal Humanitarian Organizations
+  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
+* LearnOSM - https://learnosm.org/
+  * Tasking Manager (User and Admin Guides)
 ***
 ## Lesson Plan
 ### Lesson 1:
