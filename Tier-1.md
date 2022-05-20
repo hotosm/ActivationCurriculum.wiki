@@ -24,8 +24,6 @@ It is expected that before taking this course, persons interested in coordinatin
   * JOSM - Adding Aerial Imagery
 * Digital Humanitarian Network - https://www.digitalhumanitarians.com/
   * Guidance for Collaborating with Volunteers & Technical Communities
-  * Guidance for Collaborating with Formal Humanitarian Organizations
-  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
 * Nepal 2015 Earthquake Reports - https://www.hotosm.org/projects/nepal_2015_earthquake_response
   * Nepal Earthquake: A note of thanks to HOT’s aerial imagery providers
   * Kathmandu Living Labs is working to respond in Nepal: help them out!
