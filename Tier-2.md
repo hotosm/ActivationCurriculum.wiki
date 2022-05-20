@@ -8,19 +8,24 @@ At the end of this course students will be considered a "Tier 2 Activator" and h
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 Activator course.
 ***
 ## Objectives
-1. **Ensure Data Quality** - some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
-2. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders.
-3. **Review and Learn** - an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
+1. **Develop Data Schema** - often data is already available either through a 3rd party, 'built-in' sources like the Meta MapWithAI tools, or otherwise available to be imported into OSM. Tier 2 Activators will know what to look for, and how to start the process of included alternative data sources into OSM. Likewise, Tier 2 Activators will be able to determine the appropriate tagging schema to use for the mapping at hand, and how to propose new tags if no appropriate ones exist.
+2. **Ensure Data Quality** - some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
+3. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders.
+4. **Review and Learn** - an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
 ***
 ## Required Reading
 * 
   *
 ***
 ## Lesson Plan
-### Lesson 1:
-Sample Text
-### Lesson 2:
-Sample Text
+### Lesson 1: OSM Imports and Tagging
+In this lesson the student will be exposed to the import guidelines and tagging proposal process established by the Data Working Group of the OpenStreetMap Foundation.
+### Lesson 2: Tile and Project Validation
+Tier 2 Activators will need to be able to assess the quality of data being produced by the mappers. Sometimes students will be focused on fixing the data, but often it is better to try and correct the mapper so their future contributions no longer need fixing. This is done both at an individual task level, but also at a project wide level to ensure that the final product is high quality all around.
+### Lesson 3: OSM Data Exports and Usage
+A key skill of Activators at Tier 2 is being able to find or create appropriate exports of OSM data that internal and external data users can then create maps and map products with.
+### Lesson 4: Capturing, Reporting and Reviewing Activations
+One of the most important, but often overlooked, functions of Activators is their work to document, report and learn from Activations. This lesson will introduce Tier 2 Activators to editing the wiki, using templates that help capture the many aspects of a response, the necessities to comply with the OSMF Organized Editing Guidelines and finally - what is expected at the conclusion of a response to capture and learn from all stakeholders' feedback.
 ***
 ## Quizzes and Tests
 ### Quizzes
