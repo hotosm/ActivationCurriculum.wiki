@@ -15,7 +15,7 @@ It is expected that before taking this course, persons interested in coordinatin
 ## Required Reading
 * HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
 * HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
-* LearnOSM - https://learnosm.org/en/
+* LearnOSM - https://learnosm.org/
   * Coordination Section
   * Reviewing the Data
   * Introduction to Aerial Imagery
