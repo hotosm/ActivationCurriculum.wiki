@@ -34,10 +34,14 @@ One of the most important, but often overlooked, functions of Activators is thei
 * This lesson will have one final test/exam that will present the student four to six questions out of a pool of eight to ten. This will be graded and to pass the participant will need to get 80% or greater correct. Once complete the student will be recognized as a Tier 2 Activator - Trainee.
 ***
 ## Tasks and Endorsements
-### Task 1: Example
-Sample Text
-### Task 2: Example
-Sample Text
+### Task 1: Wiki-Editing
+The Trainee will have several types of wiki-pages to edit, including an Activation page, a tagging or import proposal and an Organized Editing Activity.
+### Task 2: Extract and Use
+Trainees will need to show several ways to export or extract data, at least the HOT Export Tool and Overpass Turbo; and use that extracted data to produce a simple map.
+### Task 3: Quality Assurance
+Trainees for Tier 2 will need to do some hands-on validation of both individual tasks, giving good constructive feedback for new mappers to learn and at least one project-wide review to see how many small errors can lead to a big deficit of quality across a wide area.
+### Task 4: Debrief and AAR
+Maybe the most important thing trainee's will learn is how to conduct a thorough Debrief and After Action Review which solicits feedback from all stakeholders in a way that the team can learn what they did well, and should keep doing; what they did not do so well, and need to improve and any ideas for changing the process to make response more efficient and effective.
 ***
 ## Course Planner
 * Option 1: Self-paced
