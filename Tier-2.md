@@ -23,7 +23,6 @@ In order to begin this course, students need to have completed the coursework an
   * Using OSM Data in QGIS
   * Manipulating Data with Osmosis
   * Humanitarian Mapping
-  * Tasking Manager
   * JOSM-Detailed Editing Section
 ***
 ## Lesson Plan
