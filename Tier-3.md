@@ -8,8 +8,9 @@ At the end of this course students will be considered a "Tier 3 Activator" and h
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 and Tier 2 Activator courses.
 ***
 ## Objectives
-1. 
-
+1. **Liaise with Communities and Partners** - building on the Tier 2 skills of communicating with a variety of stakeholders, Tier 3 Activators will progress to a level of being able to discuss with partners and communities to transmit identified or perceived needs into actionable requests for the mapping community.
+2. **Full Cycle Disaster Management** - After focusing partners and communities requests into mapping actions, Tier 3 Activators will learn how to manage all aspects of successfully fulfilling those requests, as well as supporting the community into the recovery and then anticipatory actions before the next incident strikes.
+3. **Create and Manage Mapping Projects** - A key privilege of Tier 3 Activators is that they will be trained and granted access to create projects on the HOT Tasking Manager. Students will also be introduced to other tools for mapping projects to consider using if the TM is not the correct source. Becoming managers/project creators on these other tools is not managed by HOT directly, so it will be up to the Tier 3 Activator to request permissions if/when it becomes necessary.
 ***
 ## Required Reading
 * 
