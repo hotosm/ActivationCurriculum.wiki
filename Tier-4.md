@@ -34,10 +34,12 @@ The Activation Lead will be seen as the focal point of contact for all stakehold
 * This lesson will have one final test/exam that will present the student four to six questions out of a pool of eight to ten. This will be graded and to pass the participant will need to get 80% or greater correct. Once complete the student will be recognized as a Tier 4 Activator - Trainee.
 ***
 ## Tasks and Endorsements
-### Task 1: Example
-Sample Text
-### Task 2: Example
-Sample Text
+### Task 1: Policy Check
+At the start, or early on in an Activation, or Simulation, the Tier 4 Activator trainee will need to check, and where lacking, improve all policy compliance.
+### Task 2: Stand up a Team
+For an Activation, or Simulation, the Tier 4 Activator trainee will need to recruit a team appropriate for managing the response.
+### Task 3: Activation Debrief
+Upon conclusion of an Activator Tier 4 trainee's response, a debrief (with or alongside an After Action Review) will be conducted by the trainee.
 ***
 ## Course Planner
 * Option 1: Self-paced
