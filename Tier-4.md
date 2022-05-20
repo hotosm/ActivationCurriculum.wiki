@@ -13,8 +13,11 @@ In order to begin this course, students need to have completed the coursework an
 3. **Morale** - Team morale starts at the top. This course will teach Activation Lead students to understand the various types of leadership, some tips and tricks to avoid getting burnt out themselves as well as keep morale amongst the team, partners, communities and various other stakeholders high.
 ***
 ## Required Reading
-* 
-  *
+* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
+* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
+* Digital Humanitarian Network: https://www.digitalhumanitarians.com/
+  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
+* OSMF Organized Editing Guidelines: https://wiki.osmfoundation.org/wiki/Organised_Editing_Guidelines 
 ***
 ## Lesson Plan
 ### Lesson 1:
