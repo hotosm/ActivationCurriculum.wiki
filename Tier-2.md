@@ -24,6 +24,9 @@ In order to begin this course, students need to have completed the coursework an
   * Manipulating Data with Osmosis
   * Humanitarian Mapping
   * JOSM-Detailed Editing Section
+* OpenStreetMap Wiki - https://wiki.openstreetmap.org/
+  * https://wiki.openstreetmap.org/wiki/Proposal
+  * https://wiki.openstreetmap.org/wiki/Import/Guidelines
 ***
 ## Lesson Plan
 ### Lesson 1: OSM Imports and Tagging
