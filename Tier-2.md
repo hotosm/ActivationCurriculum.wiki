@@ -27,6 +27,7 @@ In order to begin this course, students need to have completed the coursework an
 * OpenStreetMap Wiki - https://wiki.openstreetmap.org/
   * https://wiki.openstreetmap.org/wiki/Proposal
   * https://wiki.openstreetmap.org/wiki/Import/Guidelines
+  * https://wiki.openstreetmap.org/wiki/Template:Activation
 ***
 ## Lesson Plan
 ### Lesson 1: OSM Imports and Tagging
