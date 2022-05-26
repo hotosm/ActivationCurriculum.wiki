@@ -14,6 +14,9 @@ It is expected that before taking this course, persons interested in coordinatin
 ***
 ## Required Reading
 * HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
+* Center For Disaster Philanthropy (CDP): https://disasterphilanthropy.org/
+  * The Disaster Life Cycle
+* HOT Disaster Services Webpage: https://www.hotosm.org/disaster-services/project_activations.html
 * HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
 * LearnOSM - https://learnosm.org/
   * Coordination Section
