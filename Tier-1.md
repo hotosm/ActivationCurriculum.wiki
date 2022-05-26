@@ -12,12 +12,13 @@ It is expected that before taking this course, persons interested in coordinatin
 2. **Communication Triage** - especially in the early stages of a major incident, communication can be chaotic. Tier 1 Activators need to be able to navigate the flurry of messages and help the team address them quickly and appropriately.
 3. **Assess an Area of Interest** - Before mappers can be directed to add missing features (buildings, roads, etc.) the area must be assessed to determine what features are missing, what features would be most useful to map, where is the greatest need, and what imagery should be used? All Tier 1 Activators should know how to perform this assessment (a.k.a. "Size-up") so that lead Activators have the information necessary to make informed, appropriate, decisions on how to respond.
 ***
-## Required Reading
+## Course Resources
 * HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
 * Center For Disaster Philanthropy (CDP): https://disasterphilanthropy.org/
   * The Disaster Life Cycle
 * HOT Disaster Services Webpage: https://www.hotosm.org/disaster-services/project_activations.html
 * HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
+* Introduction to HOT Disaster Mapping [video](https://www.youtube.com/watch?v=j1dBJSzCUKQ) and [slides](https://docs.google.com/presentation/d/1GLkFtta85BtWyFUSBzS7vmAkE9lKUa2zJD6VIe3OxOg/edit?usp=sharing)
 * LearnOSM - https://learnosm.org/
   * Coordination Section
   * Reviewing the Data
