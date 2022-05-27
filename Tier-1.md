@@ -38,7 +38,7 @@ It is expected that before taking this course, persons interested in coordinatin
   * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
 ***
 ## Lesson Plan
-### Lesson 1: Anatomy of an Activation
+### Lesson 1: [Anatomy of an Activation](https://docs.google.com/document/d/1CPH_7NSKffMnaSZFZSn8Nmi6CRTJ5Rmvun1Rp6NJKfQ/edit#heading=h.vrhvb96nxxe9)
 This lesson will introduce the student to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up.
 ### Lesson 2: Caring for the Community, Team and Self
 This lesson covers the basics of physical, emotional/mental and legal risk to not just the Activator but to everyone involved in a response. Ways to mitigate risk and reduce impact of the negative aspects of being involved in a response are given.
