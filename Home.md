@@ -1,6 +1,6 @@
 Welcome to the Activation Curriculum wiki!
 ***
-**Version 2** (coming soon) uses a Tier System (with four modules) to teach the knowledge necessary for an individual, community, or organization, to be able to coordinate any disaster mapping response successfully.
+**Version 2** (coming soon) uses a Tier System (with four steps) to teach the knowledge necessary for an individual, community, or organization, to be able to coordinate any disaster mapping response successfully.
 * [[Tier 1]]
 * [[Tier 2]]
 * [[Tier 3]]
