@@ -18,6 +18,8 @@ In order to begin this course, students need to have completed the coursework an
 * Digital Humanitarian Network - https://www.digitalhumanitarians.com/
   * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
 * OSMF Organized Editing Guidelines: https://wiki.osmfoundation.org/wiki/Organised_Editing_Guidelines 
+* Wilson Center Publication - https://www.wilsoncenter.org
+  * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
 ***
 ## Lesson Plan
 ### Lesson 1: Putting Policy into Practice
