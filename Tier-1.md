@@ -39,7 +39,7 @@ It is expected that before taking this course, persons interested in coordinatin
 ### Lesson 1: [Anatomy of an Activation](https://docs.google.com/document/d/1CPH_7NSKffMnaSZFZSn8Nmi6CRTJ5Rmvun1Rp6NJKfQ/edit#heading=h.vrhvb96nxxe9)
 This lesson will introduce the student to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up.
 ### Lesson 2: [Community, Team and Self Care](https://docs.google.com/document/d/1i2RIIDBihpddKmZ-QnUwknCDHnO-xnbX5_1koMBRknA/edit?usp=sharing)
-This lesson covers the basics of physical, emotional/mental and legal risk to not just the Activator but to everyone involved in a response. Ways to mitigate risk and reduce impact of the negative aspects of being involved in a response are given.
+This lesson covers the basics of physical, and emotional/mental risks to not just the Activator but to everyone involved in a response. Ways to mitigate risk and reduce impact of the negative aspects of being involved in a response are given.
 ### Lesson 3: Effective Communications
 The final lesson in this course will explain the myriad of ways that communication happens internally and externally during a response. Setting new Activators up for successfully triaging and managing communication during the often hectic first days of an incident.
 ***
