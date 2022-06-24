@@ -10,7 +10,7 @@ In order to begin this course, students need to have completed the coursework an
 ## Objectives
 1. **Develop Data Schema** - often data is already available either through a 3rd party, 'built-in' sources like the Meta MapWithAI tools, or otherwise available to be imported into OSM. Tier 2 Activators will know what to look for, and how to start the process of included alternative data sources into OSM. Likewise, Tier 2 Activators will be able to determine the appropriate tagging schema to use for the mapping at hand, and how to propose new tags if no appropriate ones exist.
 2. **Ensure Data Quality** - some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
-3. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders.
+3. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders. This includes expected documentation such as an Organised Editing Activity page.
 4. **Review and Learn** - an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
 ***
 ## Required Reading
@@ -27,6 +27,7 @@ In order to begin this course, students need to have completed the coursework an
 * OpenStreetMap Wiki - https://wiki.openstreetmap.org/
   * https://wiki.openstreetmap.org/wiki/Proposal
   * https://wiki.openstreetmap.org/wiki/Import/Guidelines
+  * https://wiki.openstreetmap.org/wiki/Organised_Editing_Guidelines
   * https://wiki.openstreetmap.org/wiki/Template:Activation
 ***
 ## Lesson Plan
