@@ -30,8 +30,8 @@ In order to begin this course, students need to have completed the coursework an
   * https://wiki.openstreetmap.org/wiki/Template:Activation
 ***
 ## Lesson Plan
-### Lesson 1: OSM Imports and Tagging
-In this lesson the student will be exposed to the import guidelines and tagging proposal process established by the Data Working Group of the OpenStreetMap Foundation.
+### Lesson 1: Tagging, Imports and Organized Editing
+In this lesson the student will be exposed to the guidelines for importing data, the tagging proposal process and the Organized Editing Guidelines (OEG) established by the Data Working Group of the OpenStreetMap Foundation.
 ### Lesson 2: Tile and Project Validation
 Tier 2 Activators will need to be able to assess the quality of data being produced by the mappers. Sometimes students will be focused on fixing the data, but often it is better to try and correct the mapper so their future contributions no longer need fixing. This is done both at an individual task level, but also at a project wide level to ensure that the final product is high quality all around.
 ### Lesson 3: OSM Data Exports and Usage
@@ -47,7 +47,7 @@ One of the most important, but often overlooked, functions of Activators is thei
 ***
 ## Tasks and Endorsements
 ### Task 1: Wiki-Editing
-The Trainee will have several types of wiki-pages to edit, including an Activation page, a tagging or import proposal and an Organized Editing Activity.
+The Trainee will have several options for types of wiki-pages to edit, including an Activation page, a tagging or import proposal, or an Organized Editing Activity.
 ### Task 2: Extract and Use
 Trainees will need to show several ways to export or extract data, at least the HOT Export Tool and Overpass Turbo; and use that extracted data to produce a simple map.
 ### Task 3: Quality Assurance
