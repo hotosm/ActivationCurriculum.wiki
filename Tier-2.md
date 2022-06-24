@@ -31,7 +31,7 @@ In order to begin this course, students need to have completed the coursework an
   * https://wiki.openstreetmap.org/wiki/Template:Activation
 ***
 ## Lesson Plan
-### Lesson 1: Tagging, Imports and Organized Editing
+### Lesson 1: [Tagging, Imports and Organized Editing](https://docs.google.com/document/d/1jbPin-6jS4oNkeTojRzE0uEFlcjjn8qrVUlAElKsiLk/edit?usp=sharing)
 In this lesson the student will be exposed to the guidelines for importing data, the tagging proposal process and the Organized Editing Guidelines (OEG) established by the Data Working Group of the OpenStreetMap Foundation.
 ### Lesson 2: Tile and Project Validation
 Tier 2 Activators will need to be able to assess the quality of data being produced by the mappers. Sometimes students will be focused on fixing the data, but often it is better to try and correct the mapper so their future contributions no longer need fixing. This is done both at an individual task level, but also at a project wide level to ensure that the final product is high quality all around.
