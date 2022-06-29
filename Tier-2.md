@@ -38,7 +38,7 @@ Tier 2 Activators will need to be able to assess the quality of data being produ
 ### Lesson 3: [OSM Data Exports and Usage](https://docs.google.com/document/d/18TyvfZZjeW21wv-CUhUMzuVelyuu5HetFHxbePMcx3k/edit?usp=sharing)
 A key skill of Activators at Tier 2 is being able to find or create appropriate exports of OSM data that internal and external data users can then create maps and map products with. Often those (potential) users are new to OSM and we need to be prepared to guide them through their first uses of the data or basemaps.
 ### Lesson 4: Capturing, Reporting and Reviewing Activations
-One of the most important, but often overlooked, functions of Activators is their work to document, report and learn from Activations. This lesson will introduce Tier 2 Activators to editing the wiki, using templates that help capture the many aspects of a response, the necessities to comply with the OSMF Organized Editing Guidelines and finally - what is expected at the conclusion of a response to capture and learn from all stakeholders' feedback.
+One of the most important, but often overlooked, functions of Activators is their work to document, report and learn from Activations. This lesson will build upon earlier Tier 2 training to further edit the wiki, using templates that help capture the many aspects of a response, the necessities to comply with the OSMF Organized Editing Guidelines and finally - what is expected at the conclusion of a response to capture and learn from all stakeholder feedback.
 ***
 ## Quizzes and Tests
 ### Quizzes
