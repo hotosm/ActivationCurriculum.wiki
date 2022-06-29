@@ -33,7 +33,7 @@ In order to begin this course, students need to have completed the coursework an
 ## Lesson Plan
 ### Lesson 1: [Tagging, Imports and Organized Editing](https://docs.google.com/document/d/1jbPin-6jS4oNkeTojRzE0uEFlcjjn8qrVUlAElKsiLk/edit?usp=sharing)
 In this lesson the student will be exposed to the guidelines for importing data, the tagging proposal process and the Organized Editing Guidelines (OEG) established by the Data Working Group of the OpenStreetMap Foundation.
-### Lesson 2: Tile and Project Validation
+### Lesson 2: [Tile and Project Validation](https://docs.google.com/document/d/19jDNr2JMYwIFuVi1L-iq4BlH2Oc5Gl0s99SxQdUWblk/edit?usp=sharing)
 Tier 2 Activators will need to be able to assess the quality of data being produced by the mappers. Sometimes students will be focused on fixing the data, but often it is better to try and correct the mapper so their future contributions no longer need fixing. This is done both at an individual task level, but also at a project wide level to ensure that the final product is high quality all around.
 ### Lesson 3: OSM Data Exports and Usage
 A key skill of Activators at Tier 2 is being able to find or create appropriate exports of OSM data that internal and external data users can then create maps and map products with.
@@ -49,10 +49,10 @@ One of the most important, but often overlooked, functions of Activators is thei
 ## Tasks and Endorsements
 ### Task 1: Wiki-Editing
 The Trainee will have several options for types of wiki-pages to edit, including an Activation page, a tagging or import proposal, or an Organized Editing Activity.
-### Task 2: Extract and Use
-Trainees will need to show several ways to export or extract data, at least the HOT Export Tool and Overpass Turbo; and use that extracted data to produce a simple map.
-### Task 3: Quality Assurance
+### Task 2: Quality Assurance
 Trainees for Tier 2 will need to do some hands-on validation of both individual tasks, giving good constructive feedback for new mappers to learn and at least one project-wide review to see how many small errors can lead to a big deficit of quality across a wide area.
+### Task 3: Extract and Use
+Trainees will need to show several ways to export or extract data, at least the HOT Export Tool and Overpass Turbo; and use that extracted data to produce a simple map.
 ### Task 4: Debrief and AAR
 Maybe the most important thing trainee's will learn is how to conduct a thorough Debrief and After Action Review which solicits feedback from all stakeholders in a way that the team can learn what they did well, and should keep doing; what they did not do so well, and need to improve and any ideas for changing the process to make response more efficient and effective.
 ***
