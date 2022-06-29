@@ -48,7 +48,7 @@ One of the most important, but often overlooked, functions of Activators is thei
 ***
 ## Tasks and Endorsements
 ### Task 1: Wiki-Editing
-The Trainee will have several options for types of wiki-pages to edit, including an Activation page, a tagging or import proposal, or an Organized Editing Activity.
+The Trainee will need to make significant edits to an OSM wiki-page, suggestions include (but are not limited to) an Activation page, a tagging or import proposal, or an Organized Editing Activity.
 ### Task 2: Quality Assurance
 Trainees for Tier 2 will need to do some hands-on validation of both individual tasks, giving good constructive feedback for new mappers to learn and at least one project-wide review to see how many small errors can lead to a big deficit of quality across a wide area.
 ### Task 3: Extract and Use
