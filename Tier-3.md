@@ -23,7 +23,7 @@ In order to begin this course, students need to have completed the coursework an
 ### Lesson 1: [Developing Needs](https://docs.google.com/document/d/1KAs0XqQl6s1-8H1Wh_lrGXjWq3ISN0a79pGiYPzCAZg/edit?usp=sharing)
 This lesson will build on the communication skills of Activator Tier 2 training. Sometimes partners or even local communities may not fully understand OpenStreetMap, or what data needs can help in a response. This lesson will provide some techniques to take even the least informative request and turn it into a solid, actionable need.
 ### Lesson 2: Completing the Cycle
-There are four phases of Activation defined in the Activation Protocol, this lesson will give the Tier 3 student an understanding of our role in each of those.
+There are four phases of Activation defined in the Activation Protocol, this lesson will give the Tier 3 student an understanding of all Activators' roles in each of those.
 ### Lesson 3: Task Management
 Now it is time for the Activator in training to learn project creation and management in the Tasking Manager (as well as guidance for when and how to use other tools if the Tasking Manager is not the right one).
 ***
