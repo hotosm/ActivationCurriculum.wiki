@@ -24,7 +24,7 @@ In order to begin this course, students need to have completed the coursework an
 ## Lesson Plan
 ### Lesson 1: [Putting Policy into Practice](https://docs.google.com/document/d/1hpAipg8THYr15CoarqjuRFdcMgsPRg_ms6_ZCireFVY/edit?usp=sharing)
 This lesson will take the student through the ropes (policies, guidelines, and legal doctrine) that ultimately insure that conduct during a disaster response is protected, defensible and ethically sound.
-### Lesson 2: Managing a Team
+### Lesson 2: [Managing a Team](https://docs.google.com/document/d/1fKRgnnA24ecBaRlzQ2kd6kgdB-mH2zo6EPwHaoHUivQ/edit?usp=sharing)
 The Tier 4 Activator will need a solid foundation for leading a team, especially one that is mostly remote and potentially spread across many time zones. Setting expectations, leading by example, giving ample notice of when the team stands up and is demobilized upon conclusion, while ensuring their health throughout the event and their feedback captured at the end; there are many aspects students need to know.
 ### Lesson 3: Relationship Building
 The Activation Lead will be seen as the focal point of contact for all stakeholders, internal and external. They will have to navigate relationships of all sorts and will directly influence the morale of the team, the crowd and stakeholders. Tier 4 Activators will need to know how to make it out of an incident response with people wanting to work with them again, a strong sense of camaraderie, and a satisfactory completion of all objectives. 
