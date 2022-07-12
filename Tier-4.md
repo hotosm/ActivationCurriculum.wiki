@@ -22,7 +22,7 @@ In order to begin this course, students need to have completed the coursework an
   * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
 ***
 ## Lesson Plan
-### Lesson 1: Putting Policy into Practice
+### Lesson 1: [Putting Policy into Practice](https://docs.google.com/document/d/1hpAipg8THYr15CoarqjuRFdcMgsPRg_ms6_ZCireFVY/edit?usp=sharing)
 This lesson will take the student through the ropes (policies, guidelines, and legal doctrine) that ultimately insure that conduct during a disaster response is protected, defensible and ethically sound.
 ### Lesson 2: Managing a Team
 The Tier 4 Activator will need a solid foundation for leading a team, especially one that is mostly remote and potentially spread across many time zones. Setting expectations, leading by example, giving ample notice of when the team stands up and is demobilized upon conclusion, while ensuring their health throughout the event and their feedback captured at the end; there are many aspects students need to know.
