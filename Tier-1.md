@@ -7,41 +7,19 @@ At the end of this course, trainees will be considered a "Tier 1 Activator" and 
 ## Prerequisite(s)
 It is expected that before taking this course, persons interested in coordinating a disaster response will be very familiar with OpenStreetMap (the project, the database, and the community). The courses provided do not explain the basics of OSM such as editing, the common tools used (i.e. editors) nor common concepts of spatial information management systems (a.k.a. Geographic Information Systems (GIS)) or modern mapping techniques such as digitizing satellite imagery.
 ***
-## Objectives
-1. **Assess an Area of Interest** - Before mappers can be directed to add missing features (buildings, roads, etc.) the area must be assessed to determine what features are missing, what features would be most useful to map, where is the greatest need, and what imagery should be used? All Tier 1 Activators should know how to perform this assessment (a.k.a. "Size-up") so that lead Activators have the information necessary to make informed, appropriate, decisions on how to respond.
-2. **Ensure a Healthy Digital Environment** - during a disaster response, tensions can run high and demands may become overwhelming. All Activators need to do their part to keep themselves, their fellow Activators, and the crowd out of harms way - physically, and emotionally.
-3. **Communication Triage** - especially in the early stages of a major incident, communication can be chaotic. Tier 1 Activators need to be able to navigate the flurry of messages and help the team address them quickly and appropriately.
-***
-## Course Resources
-* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
-* Center For Disaster Philanthropy (CDP): https://disasterphilanthropy.org/
-  * The Disaster Life Cycle
-* HOT Disaster Services Webpage: https://www.hotosm.org/disaster-services/project_activations.html
-* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
-* Introduction to HOT Disaster Mapping [video](https://www.youtube.com/watch?v=j1dBJSzCUKQ) and [slides](https://docs.google.com/presentation/d/1GLkFtta85BtWyFUSBzS7vmAkE9lKUa2zJD6VIe3OxOg/edit?usp=sharing)
-* LearnOSM - https://learnosm.org/
-  * Coordination Section
-  * Reviewing the Data
-  * Introduction to Aerial Imagery
-  * Correcting Imagery Offset
-  * Aerial Imagery & Alignment - iD editor
-  * JOSM - Adding Aerial Imagery
-* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
-  * Guidance for Collaborating with Volunteers & Technical Communities
-* Nepal 2015 Earthquake Reports - https://www.hotosm.org/projects/nepal_2015_earthquake_response
-  * Nepal Earthquake: A note of thanks to HOT’s aerial imagery providers
-  * Kathmandu Living Labs is working to respond in Nepal: help them out!
-  * Help improve mapping: Take HOT's community survey
-* Ushahidi Blog - https://www.ushahidi.com/about/blog
-  * A Road Not Yet Traveled
-***
 ## Lesson Plan
 ### Lesson 1: [Anatomy of an Activation](https://docs.google.com/document/d/1CPH_7NSKffMnaSZFZSn8Nmi6CRTJ5Rmvun1Rp6NJKfQ/edit#heading=h.vrhvb96nxxe9)
-This lesson will introduce the student to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up.
+Before mappers can be directed to add missing features (buildings, roads, etc.) the area must be assessed to determine what features are missing, what features would be most useful to map, where is the greatest need, and what imagery should be used? All Tier 1 Activators should know how to perform this assessment (a.k.a. "Size-up") so that lead Activators have the information necessary to make informed, appropriate, decisions on how to respond.
+
+This lesson will introduce the student to the Disaster Cycle and how the 4 phases of Activation relate. It will also introduce the key components of an incident Size-up. 
 ### Lesson 2: [Community, Team and Self Care](https://docs.google.com/document/d/1i2RIIDBihpddKmZ-QnUwknCDHnO-xnbX5_1koMBRknA/edit?usp=sharing)
+During a disaster response, tensions can run high and demands may become overwhelming. All Activators need to do their part to keep themselves, their fellow Activators, and the crowd out of harms way - physically, and emotionally.
+
 This lesson covers the basics of physical, and emotional/mental risks to not just the Activator but to everyone involved in a response. Ways to mitigate risk and reduce impact of the negative aspects of being involved in a response are given.
 ### Lesson 3: [Effective Communications](https://docs.google.com/document/d/1x-yzsZAV0Fynf6qpTmseCaP2aUIx2o6NzZdUyl8Fxqg/edit?usp=sharing)
-The final lesson in this course will explain the myriad of ways that communication happens internally and externally during a response. Setting new Activators up for successfully triaging and managing communication during the often hectic first days of an incident.
+Especially in the early stages of a major incident, communication can be chaotic. Tier 1 Activators need to be able to navigate the flurry of messages and help the team address them quickly and appropriately.
+
+The final lesson in this course explores the myriad of ways that communication happens internally and externally during a response. Setting new Activators up for successfully triaging and managing communication during the often hectic first days of an incident.
 ***
 ## Quizzes and Tests
 ### Quizzes
@@ -70,4 +48,27 @@ The trainee will need to participate in an Activation, or Simulation to finish t
 ## Completion Recognition
 ### Tier 1 Activator
 This is the general recognition given to those who complete this (Activator Tier 1) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 1 Activator Trainee) and upon completion of all endorsements (Tier 1 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T1 Trainee and T1 Activator).
+***
+## Course Resources
+* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
+* Center For Disaster Philanthropy (CDP): https://disasterphilanthropy.org/
+  * The Disaster Life Cycle
+* HOT Disaster Services Webpage: https://www.hotosm.org/disaster-services/project_activations.html
+* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
+* Introduction to HOT Disaster Mapping [video](https://www.youtube.com/watch?v=j1dBJSzCUKQ) and [slides](https://docs.google.com/presentation/d/1GLkFtta85BtWyFUSBzS7vmAkE9lKUa2zJD6VIe3OxOg/edit?usp=sharing)
+* LearnOSM - https://learnosm.org/
+  * Coordination Section
+  * Reviewing the Data
+  * Introduction to Aerial Imagery
+  * Correcting Imagery Offset
+  * Aerial Imagery & Alignment - iD editor
+  * JOSM - Adding Aerial Imagery
+* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
+  * Guidance for Collaborating with Volunteers & Technical Communities
+* Nepal 2015 Earthquake Reports - https://www.hotosm.org/projects/nepal_2015_earthquake_response
+  * Nepal Earthquake: A note of thanks to HOT’s aerial imagery providers
+  * Kathmandu Living Labs is working to respond in Nepal: help them out!
+  * Help improve mapping: Take HOT's community survey
+* Ushahidi Blog - https://www.ushahidi.com/about/blog
+  * A Road Not Yet Traveled
 ***
