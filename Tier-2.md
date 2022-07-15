@@ -55,7 +55,7 @@ Maybe the most important thing trainee's will learn is how to conduct a thorough
 ### Tier 2 Activator
 This is the general recognition given to those who complete this (Activator Tier 2) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 2 Activator Trainee) and upon completion of all endorsements (Tier 2 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T2 Trainee and T2 Activator).
 ***
-## Course Materials
+## Course Materials & Sources
 * LearnOSM - https://learnosm.org/
   * Editing the Wiki
   * OSM data model
