@@ -49,7 +49,7 @@ The trainee will need to participate in an Activation, or Simulation to finish t
 ### Tier 1 Activator
 This is the general recognition given to those who complete this (Activator Tier 1) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 1 Activator Trainee) and upon completion of all endorsements (Tier 1 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T1 Trainee and T1 Activator).
 ***
-## Course Resources
+## Course Materials & Sources
 * HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
 * Center For Disaster Philanthropy (CDP): https://disasterphilanthropy.org/
   * The Disaster Life Cycle
