@@ -7,37 +7,22 @@ At the end of this course students will be considered a "Tier 2 Activator" and h
 ## Prerequisite(s)
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 Activator course.
 ***
-## Objectives
-1. **Develop Data Schema** - often data is already available either through a 3rd party, 'built-in' sources like the Meta MapWithAI tools, or otherwise available to be imported into OSM. Tier 2 Activators will know what to look for, and how to start the process of included alternative data sources into OSM. Likewise, Tier 2 Activators will be able to determine the appropriate tagging schema to use for the mapping at hand, and how to propose new tags if no appropriate ones exist.
-2. **Ensure Data Quality** - some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
-3. **Communicate Needs and Availability** - it is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders. This includes expected documentation such as an Organised Editing Activity wiki-page as well as the ability to help organizations discover and use OpenStreetMap data.
-4. **Review and Learn** - an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
-***
-## Required Reading
-* LearnOSM - https://learnosm.org/
-  * Editing the Wiki
-  * OSM data model
-  * File Formats
-  * Getting the Data
-  * Setting up PostgreSQL
-  * Using OSM Data in QGIS
-  * Manipulating Data with Osmosis
-  * Humanitarian Mapping
-  * JOSM-Detailed Editing Section
-* OpenStreetMap Wiki - https://wiki.openstreetmap.org/
-  * https://wiki.openstreetmap.org/wiki/Proposal
-  * https://wiki.openstreetmap.org/wiki/Import/Guidelines
-  * https://wiki.openstreetmap.org/wiki/Organised_Editing_Guidelines
-  * https://wiki.openstreetmap.org/wiki/Template:Activation
-***
 ## Lesson Plan
 ### Lesson 1: [Tagging, Imports and Organized Editing](https://docs.google.com/document/d/1jbPin-6jS4oNkeTojRzE0uEFlcjjn8qrVUlAElKsiLk/edit?usp=sharing)
+Often data is already available either through a 3rd party, 'built-in' sources like the Meta MapWithAI tools, or otherwise available to be imported into OSM. Tier 2 Activators will be expected to look for, and know how to start the process of including alternative data sources into OSM. Likewise, Tier 2 Activators will be able to determine the appropriate tagging schema to use for the mapping at hand, and how to propose new tags if no appropriate ones exist. And most everything Activators will do will need to follow the Organized Editing Guidelines (OEG).
+
 In this lesson the student will be exposed to the guidelines for importing data, the tagging proposal process and the Organized Editing Guidelines (OEG) established by the Data Working Group of the OpenStreetMap Foundation.
 ### Lesson 2: [Tile and Project Validation](https://docs.google.com/document/d/19jDNr2JMYwIFuVi1L-iq4BlH2Oc5Gl0s99SxQdUWblk/edit?usp=sharing)
+Some quality will be compromised when data is needed in a hurry, but HOT strives to keep that to a minimum and tries to never leave the local community with a mess to clean up afterward. Tier 2 Activators will know various techniques to employ that will keep the speed of mapping elevated while keeping data quality fit for purpose or better.
+
 Tier 2 Activators will need to be able to assess the quality of data being produced by the mappers. Sometimes students will be focused on fixing the data, but often it is better to try and correct the mapper so their future contributions no longer need fixing. This is done both at an individual task level, but also at a project wide level to ensure that the final product is high quality all around.
 ### Lesson 3: [OSM Data Exports and Usage](https://docs.google.com/document/d/18TyvfZZjeW21wv-CUhUMzuVelyuu5HetFHxbePMcx3k/edit?usp=sharing)
+It is important to both let the public, and our partners, know when we are responding, what we are looking to capture, and when that data is ready to use. Activators at Tier 2 will be able to communicate effectively with many types of stakeholders. This includes expected documentation such as an Organised Editing Activity wiki-page as well as the ability to help organizations discover and use OpenStreetMap data.
+
 A key skill of Activators at Tier 2 is being able to find or create appropriate exports of OSM data that internal and external data users can then create maps and map products with. Often those (potential) users are new to OSM and we need to be prepared to guide them through their first uses of the data or basemaps.
 ### Lesson 4: [Capturing, Reporting and Reviewing Activations](https://docs.google.com/document/d/1GJfq0jjxFnBv-nxC8anC3T1tfStGyjooc-Gjk6v3j-I/edit?usp=sharing)
+For HOT, an incident cannot be called "successfully concluded" until a debrief and after action review is complete. Typically initiated and conducted by the Activation Lead, it is important that Tier 2 Activators have a comprehensive understanding in order to assist, or facilitate, the collection of this feedback, documenting lessons learned, and taking those lessons to improve the next response.
+
 One of the most important, but often overlooked, functions of Activators is their work to document, report and learn from Activations. This lesson will build upon earlier Tier 2 training to further edit the wiki, using templates that help capture the many aspects of a response, the necessities to comply with the OSMF Organized Editing Guidelines and finally - what is expected at the conclusion of a response to capture and learn from all stakeholder feedback.
 ***
 ## Quizzes and Tests
@@ -69,4 +54,21 @@ Maybe the most important thing trainee's will learn is how to conduct a thorough
 ## Completion Recognition
 ### Tier 2 Activator
 This is the general recognition given to those who complete this (Activator Tier 2) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 2 Activator Trainee) and upon completion of all endorsements (Tier 2 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T2 Trainee and T2 Activator).
+***
+## Course Materials
+* LearnOSM - https://learnosm.org/
+  * Editing the Wiki
+  * OSM data model
+  * File Formats
+  * Getting the Data
+  * Setting up PostgreSQL
+  * Using OSM Data in QGIS
+  * Manipulating Data with Osmosis
+  * Humanitarian Mapping
+  * JOSM-Detailed Editing Section
+* OpenStreetMap Wiki - https://wiki.openstreetmap.org/
+  * https://wiki.openstreetmap.org/wiki/Proposal
+  * https://wiki.openstreetmap.org/wiki/Import/Guidelines
+  * https://wiki.openstreetmap.org/wiki/Organised_Editing_Guidelines
+  * https://wiki.openstreetmap.org/wiki/Template:Activation
 ***
