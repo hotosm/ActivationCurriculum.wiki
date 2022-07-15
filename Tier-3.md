@@ -49,7 +49,7 @@ In this final task of the Tier 3 Activator training, the student will go through
 ### Tier 3 Activator
 This is the general recognition given to those who complete this (Activator Tier 3) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 3 Activator Trainee) and upon completion of all endorsements (Tier 3 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T3 Trainee and T3 Activator).
 ***
-## Required Reading
+## Course Materials & Sources
 * HOT Membership Code: https://github.com/hotosm/hotosm-website/blob/gh-pages/downloads/HOT-Membership-Code.pdf
 * Digital Humanitarian Network - https://www.digitalhumanitarians.com/
   * Guidance for Collaborating with Formal Humanitarian Organizations
