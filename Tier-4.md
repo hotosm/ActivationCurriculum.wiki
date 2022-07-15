@@ -7,26 +7,18 @@ At the end of this course students will be considered a "Tier 4 Activator" or "A
 ## Prerequisite(s)
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1, Tier 2 and Tier 3 Activator courses.
 ***
-## Objectives
-1. **Policy, Legal Doctrine & Practice** - Tier 4 / "Lead" Activators will be those who are entrusted to Activate resources for Disaster Response on behalf of HOT. One major component of this privilege is knowing the legal doctrine of HOT, the guidance - especially relative to organized mapping - from the OpenStreetMap Foundation and HOT Policies such as the Activation Protocol, Code of Conduct and the Membership Code, which spells out a bit more how the Voting Membership conducts itself.
-2. **Mobilize and Demobilize** - Activators at Tier 4 will be called upon to recruit staff, volunteers, community members, partners and others needed for a particular response. Knowing who to go to, what to ask of them, maintaining communications with everyone throughout a response and ultimately letting them go as a conclusion is found is a large part of the day-to-day work of an Activation Lead.
-3. **Morale** - Team morale starts at the top. This course will teach Activation Lead students to understand the various types of leadership, some tips and tricks to avoid getting burnt out themselves as well as keep morale amongst the team, partners, communities and various other stakeholders high.
-***
-## Required Reading
-* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
-* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
-* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
-  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
-* OSMF Organized Editing Guidelines: https://wiki.osmfoundation.org/wiki/Organised_Editing_Guidelines 
-* Wilson Center Publication - https://www.wilsoncenter.org
-  * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
-***
 ## Lesson Plan
 ### Lesson 1: [Putting Policy into Practice](https://docs.google.com/document/d/1hpAipg8THYr15CoarqjuRFdcMgsPRg_ms6_ZCireFVY/edit?usp=sharing)
+Tier 4 / "Lead" Activators will be those who are entrusted to Activate resources for Disaster Response on behalf of HOT. One major component of this privilege is knowing the legal doctrine of HOT, the guidance - especially relative to organized mapping - from the OpenStreetMap Foundation and HOT Policies such as the Activation Protocol, Code of Conduct and the Membership Code, which spells out a bit more how the Voting Membership conducts itself.
+
 This lesson will take the student through the ropes (policies, guidelines, and legal doctrine) that ultimately insure that conduct during a disaster response is protected, defensible and ethically sound.
 ### Lesson 2: [Managing a Team](https://docs.google.com/document/d/1fKRgnnA24ecBaRlzQ2kd6kgdB-mH2zo6EPwHaoHUivQ/edit?usp=sharing)
+Activators at Tier 4 will be called upon to recruit staff, volunteers, community members, partners and others needed for a particular response. Knowing who to go to, what to ask of them, maintaining communications with everyone throughout a response and ultimately letting them go as a conclusion is found is a large part of the day-to-day work of an Activation Lead.
+
 The Tier 4 Activator will need a solid foundation for leading a team, especially one that is mostly remote and potentially spread across many time zones. Setting expectations, leading by example, giving ample notice of when the team stands up and is demobilized upon conclusion, while ensuring their health throughout the event and their feedback captured at the end; there are many aspects students need to know.
 ### Lesson 3: [Relationship Building](https://docs.google.com/document/d/1Kaeug97hANAa5xB1SyOgS5tz1wpKgEGP6aNVCQiM_bs/edit?usp=sharing)
+Team morale starts at the top. This course will teach Activation Lead students to understand the various types of leadership, some tips and tricks to avoid getting burnt out themselves as well as keep morale amongst the team, partners, communities and various other stakeholders high.
+
 The Activation Lead will be seen as the focal point of contact for all stakeholders, internal and external. They will have to navigate relationships of all sorts and will directly influence the morale of the team, the crowd and stakeholders. Tier 4 Activators will need to know how to make it out of an incident response with people wanting to work with them again, a strong sense of camaraderie, and a satisfactory completion of all objectives. 
 ***
 ## Quizzes and Tests
@@ -56,4 +48,13 @@ Upon conclusion of an Activator Tier 4 trainee's response, a debrief (with or al
 ## Completion Recognition
 ### Tier 4 Activator
 This is the general recognition given to those who complete this (Activator Tier 4) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 4 Activator Trainee) and upon completion of all endorsements (Tier 4 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T4 Trainee and T4 Activator).
+***
+## Course Materials & Sources
+* HOT Code of Conduct: https://www.hotosm.org/code-of-conduct
+* HOT Activation Protocol: https://www.hotosm.org/hot-activation-protocol
+* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
+  * Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021
+* OSMF Organized Editing Guidelines: https://wiki.osmfoundation.org/wiki/Organised_Editing_Guidelines 
+* Wilson Center Publication - https://www.wilsoncenter.org
+  * Responding to Liability: Evaluating and Reducing Tort Liability for Digital Volunteers
 ***
