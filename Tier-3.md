@@ -7,24 +7,18 @@ At the end of this course students will be considered a "Tier 3 Activator" and h
 ## Prerequisite(s)
 In order to begin this course, students need to have completed the coursework and assignments/endorsements from the Tier 1 and Tier 2 Activator courses.
 ***
-## Objectives
-1. **Liaise with Communities and Partners** - building on the Tier 2 skills of communicating with a variety of stakeholders, Tier 3 Activators will progress to a level of being able to discuss with partners and communities to transmit identified or perceived needs into actionable requests for the mapping community.
-2. **Full Cycle Disaster Management** - After focusing partners and communities requests into mapping actions, Tier 3 Activators will learn how to manage all aspects of successfully fulfilling those requests, as well as supporting the community into the recovery and then anticipatory actions before the next incident strikes.
-3. **Create and Manage Mapping Projects** - A key privilege of Tier 3 Activators is that they will be trained and granted access to create projects on the HOT Tasking Manager. Students will also be introduced to other tools for mapping projects to consider using if the TM is not the correct source. Becoming managers/project creators on these other tools is not managed by HOT directly, so it will be up to the Tier 3 Activator to request permissions if/when it becomes necessary.
-***
-## Required Reading
-* HOT Membership Code: https://github.com/hotosm/hotosm-website/blob/gh-pages/downloads/HOT-Membership-Code.pdf
-* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
-  * Guidance for Collaborating with Formal Humanitarian Organizations
-* LearnOSM - https://learnosm.org/
-  * Tasking Manager (User and Admin Guides)
-***
 ## Lesson Plan
 ### Lesson 1: [Develop Needs (Into Action)](https://docs.google.com/document/d/1KAs0XqQl6s1-8H1Wh_lrGXjWq3ISN0a79pGiYPzCAZg/edit?usp=sharing)
+Building on the Tier 2 skills of communicating with a variety of stakeholders, Tier 3 Activators will progress to a level of being able to discuss with partners and communities to transmit identified or perceived needs into actionable requests for the mapping community.
+
 This lesson will build on the communication skills of Activator Tier 2 training. Sometimes partners or even local communities may not fully understand OpenStreetMap, or what data needs can help in a response. This lesson will provide some techniques to take even the least informative request and turn it into a solid, actionable need.
 ### Lesson 2: [Completing the Cycle](https://docs.google.com/document/d/1toYkcJbBNW58QqOBBwto3LKIVB3iQnEJP3EoK21Bt8E/edit?usp=sharing)
+After focusing partners and communities requests into mapping actions, Tier 3 Activators will learn how to manage all aspects of successfully fulfilling those requests, as well as supporting the community into the recovery and then anticipatory actions before the next incident strikes.
+
 There are four phases of Activation defined in the Activation Protocol, this lesson will give the Tier 3 student an understanding of all Activators' roles in each of those.
 ### Lesson 3: [Task Management](https://docs.google.com/document/d/12RnGeo8Tv2JS-BFeFqBWS4FLQtIhhuHK8eq8MQo6-5I/edit?usp=sharing)
+A key privilege of Tier 3 Activators is that they will be trained and granted access to create projects on the HOT Tasking Manager. Students will also be introduced to other tools for mapping projects to consider using if the TM is not the correct source. Becoming managers/project creators on these other tools is not managed by HOT directly, so it will be up to the Tier 3 Activator to request permissions if/when it becomes necessary.
+
 Now it is time for the Activator in training to learn project creation and management in the Tasking Manager (as well as guidance for when and how to use other tools if the Tasking Manager is not the right one).
 ***
 ## Quizzes and Tests
@@ -54,4 +48,11 @@ In this final task of the Tier 3 Activator training, the student will go through
 ## Completion Recognition
 ### Tier 3 Activator
 This is the general recognition given to those who complete this (Activator Tier 3) course. Along with the general recognition, badges are awarded upon successful completion of the exam (Tier 3 Activator Trainee) and upon completion of all endorsements (Tier 3 Activator). Certificates are also automatically generated upon completion of the exam and endorsements (respectively T3 Trainee and T3 Activator).
+***
+## Required Reading
+* HOT Membership Code: https://github.com/hotosm/hotosm-website/blob/gh-pages/downloads/HOT-Membership-Code.pdf
+* Digital Humanitarian Network - https://www.digitalhumanitarians.com/
+  * Guidance for Collaborating with Formal Humanitarian Organizations
+* LearnOSM - https://learnosm.org/
+  * Tasking Manager (User and Admin Guides)
 ***
